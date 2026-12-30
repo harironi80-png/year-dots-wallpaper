@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Year Dots</string>
+    <string name="wallpaper_title">Year Dots Daily</string>
+    <string name="wallpaper_description">Shows every day of the year as dots. Passed days turn gray and displays how many days are left.</string>
+    <string name="set_live_wallpaper">Set as Live Wallpaper</string>
+    <string name="summary_format">%1$d left · %2$d gray of %3$d days</string>
+    <string name="wallpaper_chooser_error">Open your device Wallpaper settings and select Year Dots Daily under Live Wallpapers.</string>
+</resources>
