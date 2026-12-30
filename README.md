@@ -16,6 +16,11 @@ Open the **Year Dots** app to preview and customize:
 - **Position & Sizing**: Dot size slider, vertical offset slider (to clear lock-screen clocks), and toggle switches
 - **Day Simulator**: Scrub through any day of the year in the preview to see how dots turn gray over time
 
+## Download APK (Android)
+
+Download directly on your Android phone:
+- **[YearDots-v1.0.0.apk](https://github.com/harironi80-png/year-dots-wallpaper/raw/main/releases/YearDots-v1.0.0.apk)**
+
 ## Build & Install
 
 ```bash
